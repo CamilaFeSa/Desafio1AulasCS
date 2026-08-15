@@ -6,8 +6,16 @@
     Console.Write("Digite o segundo número número: ");
     int numero2 = int.Parse(Console.ReadLine());
 
-    Console.Write("Digite o código da conta desejada: \n1 - Soma \n2 - subtração \n3 - Multiplicação \n4 - Divisão \nEscolha: ");
-    int codOperacao = int.Parse(Console.ReadLine());
+    int codOperacao = 0; 
+
+    while (codOperacao < 1 || codOperacao > 4)
+    {
+        Console.Write("Digite o código da conta desejada: \n1 - Soma \n2 - subtração \n3 - Multiplicação \n4 - Divisão \nEscolha: ");
+        codOperacao = int.Parse(Console.ReadLine());
+
+        if (codOperacao < 1 || codOperacao > 4)
+            Console.WriteLine("\nOpção invalida");
+    }    
 
     switch (codOperacao)
     {
