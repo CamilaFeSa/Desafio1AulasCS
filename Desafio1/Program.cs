@@ -39,7 +39,7 @@
         Console.Write("\nQuer fazer outro cálculo: \n1 - Sim \n2 - Não \nDigite o código: ");
         reiniciaPrograma = int.Parse(Console.ReadLine());
 
-        if (reiniciaPrograma == 0)
+        if (reiniciaPrograma == 2)
         {
             Console.WriteLine("Até a próxima!!");
         }
